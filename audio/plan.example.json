@@ -1,0 +1,9 @@
+{
+  "duration": 39.2,
+  "voice": {"file": "locucao.wav", "gain_db": 0},
+  "music": {"file": "trilha.wav", "gain_db": -20},
+  "effects": [
+    {"file": "whoosh.wav", "start": 1.1, "source_start": 0, "length": 0.5, "gain_db": -12},
+    {"file": "teclado.wav", "start": 4.0, "source_start": 0, "length": 1.1, "gain_db": -14}
+  ]
+}
